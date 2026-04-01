@@ -1,0 +1,9 @@
+.cursor {
+  position: fixed;
+  width: 10px; height: 10px;
+  background: var(--cream);
+  border-radius: 50%;
+  pointer-events: none; 
+  transform: translate(-50%, -50%); 
+  mix-blend-mode: difference; /* ←  ça c'est pour l'effet d'inversion de couleur */
+}
